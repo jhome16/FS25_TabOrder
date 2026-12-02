@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Kolejność Tab" />
+		<text name="taborder_count" text="Pojazdy: %d" />
+		<text name="taborder_countSkipped" text="Pojazdy: %d, pominięte: %d" />
+		<text name="taborder_current" text="(obecny)" />
+		<text name="taborder_skipTag" text="[pominięty]" />
+		<text name="taborder_empty" text="Twoje gospodarstwo nie ma jeszcze pojazdów." />
+		<text name="taborder_scroll" text="%d-%d z %d (przewiń)" />
+		<text name="taborder_hintDrag" text="Przeciągnij wiersz, aby zmienić jego miejsce" />
+		<text name="taborder_hintSkip" text="Środkowy przycisk: pomiń / przywróć przy Tab" />
+		<text name="taborder_hintEnter" text="Prawy przycisk: wsiądź do pojazdu" />
+		<text name="taborder_hintMove" text="Przeciągnij tytuł, aby przesunąć; prawy przycisk resetuje" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Kolejność Tab: otwórz / zamknij listę" />
+		<text name="input_TABORDER_MOVE_UP" text="Kolejność Tab: przesuń zaznaczony w górę" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Kolejność Tab: przesuń zaznaczony w dół" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Kolejność Tab: pomiń / przywróć zaznaczony przy Tab" />
+	</texts>
+</l10n>

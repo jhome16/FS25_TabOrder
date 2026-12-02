@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="116">
+
+    <author>jhome</author>
+    <version>1.2.0.0</version>
+    <title>
+        <en>Tab Order</en>
+        <de>Tab-Reihenfolge</de>
+        <fr>Ordre Tab</fr>
+        <es>Orden de Tab</es>
+        <it>Ordine Tab</it>
+        <pl>Kolejność Tab</pl>
+        <cz>Pořadí Tab</cz>
+        <ru>Порядок Tab</ru>
+        <br>Ordem do Tab</br>
+        <nl>Tab-volgorde</nl>
+        <tr>Tab Sırası</tr>
+    </title>
+
+    <description>
+<en><![CDATA[
+Tab Order.
+Choose the order the Tab key cycles through your vehicles, and which vehicles Tab skips.
+
+- Press Left Alt + O to open the list of your farm's vehicles, in Tab order.
+- Drag a vehicle up or down with the mouse, or select it and use Left Alt + Up / Down.
+- Middle-click a vehicle (or Left Alt + S) to skip it when tabbing. Do it again to bring it back.
+- Right-click a vehicle to jump straight into it.
+- Drag the title bar to move the list anywhere on screen. Right-click the title bar to put it back.
+- The camera stays still while the list is open.
+- Your order is saved for each savegame and stays the same after customizing a vehicle in the shop.
+- New vehicles are added to the end of the list.
+
+All keys can be changed in the controls menu.
+]]></en>
+<de><![CDATA[
+Tab-Reihenfolge.
+Lege fest, in welcher Reihenfolge die Tab-Taste durch deine Fahrzeuge wechselt und welche Fahrzeuge übersprungen werden.
+
+- Linke Alt + O öffnet die Liste der Fahrzeuge deines Hofs in Tab-Reihenfolge.
+- Ziehe ein Fahrzeug mit der Maus nach oben oder unten, oder wähle es aus und nutze Linke Alt + Hoch / Runter.
+- Mittelklick auf ein Fahrzeug (oder Linke Alt + S) überspringt es beim Tabben. Erneut ausführen, um es wieder einzubeziehen.
+- Rechtsklick auf ein Fahrzeug steigt direkt ein.
+- Ziehe die Titelleiste, um die Liste beliebig zu verschieben. Rechtsklick auf die Titelleiste setzt sie zurück.
+- Die Kamera bewegt sich nicht, solange die Liste offen ist.
+- Die Reihenfolge wird pro Spielstand gespeichert und bleibt nach dem Anpassen eines Fahrzeugs im Shop erhalten.
+- Neue Fahrzeuge werden am Ende der Liste angefügt.
+
+Alle Tasten können im Steuerungsmenü geändert werden.
+]]></de>
+<fr><![CDATA[
+Ordre Tab.
+Choisissez l'ordre dans lequel la touche Tab passe d'un véhicule à l'autre, et quels véhicules sont ignorés.
+
+- Alt gauche + O ouvre la liste des véhicules de votre ferme, dans l'ordre Tab.
+- Glissez un véhicule vers le haut ou le bas avec la souris, ou sélectionnez-le et utilisez Alt gauche + Haut / Bas.
+- Clic molette sur un véhicule (ou Alt gauche + S) pour l'ignorer avec Tab. Recommencez pour le réinclure.
+- Clic droit sur un véhicule pour y monter directement.
+- Glissez la barre de titre pour déplacer la liste n'importe où. Clic droit sur la barre de titre pour la remettre en place.
+- La caméra reste immobile tant que la liste est ouverte.
+- L'ordre est enregistré pour chaque partie et reste le même après la personnalisation d'un véhicule en boutique.
+- Les nouveaux véhicules sont ajoutés en fin de liste.
+
+Toutes les touches peuvent être modifiées dans le menu des commandes.
+]]></fr>
+<es><![CDATA[
+Orden de Tab.
+Elige el orden en que la tecla Tab recorre tus vehículos y qué vehículos se omiten.
+
+- Alt izquierdo + O abre la lista de vehículos de tu granja, en el orden de Tab.
+- Arrastra un vehículo hacia arriba o abajo con el ratón, o selecciónalo y usa Alt izquierdo + Arriba / Abajo.
+- Clic central en un vehículo (o Alt izquierdo + S) para omitirlo al usar Tab. Repite para volver a incluirlo.
+- Clic derecho en un vehículo para subir directamente.
+- Arrastra la barra de título para mover la lista a cualquier lugar. Clic derecho en la barra de título para devolverla a su sitio.
+- La cámara no se mueve mientras la lista está abierta.
+- El orden se guarda para cada partida y se mantiene tras personalizar un vehículo en la tienda.
+- Los vehículos nuevos se añaden al final de la lista.
+
+Todas las teclas se pueden cambiar en el menú de controles.
+]]></es>
+<it><![CDATA[
+Ordine Tab.
+Scegli l'ordine in cui il tasto Tab passa tra i tuoi veicoli e quali veicoli vengono saltati.
+
+- Alt sinistro + O apre l'elenco dei veicoli della tua fattoria, nell'ordine Tab.
+- Trascina un veicolo su o giù con il mouse, oppure selezionalo e usa Alt sinistro + Su / Giù.
+- Clic centrale su un veicolo (o Alt sinistro + S) per saltarlo con Tab. Ripeti per includerlo di nuovo.
+- Clic destro su un veicolo per salirci direttamente.
+- Trascina la barra del titolo per spostare l'elenco ovunque. Clic destro sulla barra del titolo per riportarlo al suo posto.
+- La telecamera resta ferma mentre l'elenco è aperto.
+- L'ordine viene salvato per ogni salvataggio e resta lo stesso dopo aver personalizzato un veicolo nel negozio.
+- I nuovi veicoli vengono aggiunti in fondo all'elenco.
+
+Tutti i tasti possono essere modificati nel menu dei comandi.
+]]></it>
+<pl><![CDATA[
+Kolejność Tab.
+Wybierz kolejność, w jakiej klawisz Tab przełącza pojazdy, oraz które pojazdy są pomijane.
+
+- Lewy Alt + O otwiera listę pojazdów gospodarstwa w kolejności Tab.
+- Przeciągnij pojazd myszą w górę lub w dół albo zaznacz go i użyj Lewy Alt + Góra / Dół.
+- Kliknij pojazd środkowym przyciskiem (lub Lewy Alt + S), aby pomijać go przy Tab. Powtórz, aby go przywrócić.
+- Kliknij pojazd prawym przyciskiem, aby od razu do niego wsiąść.
+- Przeciągnij pasek tytułu, aby przenieść listę w dowolne miejsce. Prawy przycisk na pasku tytułu przywraca położenie.
+- Kamera się nie porusza, gdy lista jest otwarta.
+- Kolejność jest zapisywana dla każdego zapisu gry i pozostaje po personalizacji pojazdu w sklepie.
+- Nowe pojazdy są dodawane na koniec listy.
+
+Wszystkie klawisze można zmienić w menu sterowania.
+]]></pl>
+<cz><![CDATA[
+Pořadí Tab.
+Vyber pořadí, ve kterém klávesa Tab přepíná vozidla, a která vozidla se přeskakují.
+
+- Levý Alt + O otevře seznam vozidel tvé farmy v pořadí Tab.
+- Přetáhni vozidlo myší nahoru nebo dolů, nebo ho vyber a použij Levý Alt + Nahoru / Dolů.
+- Kliknutím prostředním tlačítkem (nebo Levý Alt + S) se vozidlo při Tab přeskakuje. Opakováním ho vrátíš.
+- Kliknutím pravým tlačítkem do vozidla rovnou nastoupíš.
+- Přetažením titulku přesuneš seznam kamkoli na obrazovku. Pravým tlačítkem na titulek ho vrátíš na místo.
+- Kamera se nehýbe, dokud je seznam otevřený.
+- Pořadí se ukládá pro každou uloženou hru a zůstane stejné i po úpravě vozidla v obchodě.
+- Nová vozidla se přidávají na konec seznamu.
+
+Všechny klávesy lze změnit v nabídce ovládání.
+]]></cz>
+<ru><![CDATA[
+Порядок Tab.
+Выберите, в каком порядке клавиша Tab переключает технику и какую технику пропускать.
+
+- Левый Alt + O открывает список техники вашей фермы в порядке Tab.
+- Перетащите технику мышью вверх или вниз, либо выберите её и нажмите Левый Alt + Вверх / Вниз.
+- Средняя кнопка мыши по технике (или Левый Alt + S) — пропускать её при Tab. Повторите, чтобы вернуть.
+- Правая кнопка мыши по технике — сразу сесть в неё.
+- Перетащите заголовок, чтобы переместить список в любое место экрана. Правая кнопка по заголовку возвращает его на место.
+- Пока список открыт, камера не двигается.
+- Порядок сохраняется для каждого сохранения и не меняется после настройки техники в магазине.
+- Новая техника добавляется в конец списка.
+
+Все клавиши можно изменить в меню управления.
+]]></ru>
+<br><![CDATA[
+Ordem do Tab.
+Escolha a ordem em que a tecla Tab alterna entre seus veículos e quais veículos são ignorados.
+
+- Alt esquerdo + O abre a lista de veículos da sua fazenda, na ordem do Tab.
+- Arraste um veículo para cima ou para baixo com o mouse, ou selecione-o e use Alt esquerdo + Cima / Baixo.
+- Clique do meio em um veículo (ou Alt esquerdo + S) para ignorá-lo no Tab. Repita para incluí-lo de novo.
+- Clique direito em um veículo para entrar nele direto.
+- Arraste a barra de título para mover a lista para qualquer lugar. Clique direito na barra de título para voltá-la ao lugar.
+- A câmera fica parada enquanto a lista está aberta.
+- A ordem é salva para cada jogo salvo e continua a mesma depois de personalizar um veículo na loja.
+- Veículos novos são adicionados ao fim da lista.
+
+Todas as teclas podem ser alteradas no menu de controles.
+]]></br>
+<nl><![CDATA[
+Tab-volgorde.
+Kies de volgorde waarin de Tab-toets door je voertuigen wisselt, en welke voertuigen worden overgeslagen.
+
+- Linker Alt + O opent de lijst met voertuigen van je boerderij, in Tab-volgorde.
+- Sleep een voertuig met de muis omhoog of omlaag, of selecteer het en gebruik Linker Alt + Omhoog / Omlaag.
+- Middelklik op een voertuig (of Linker Alt + S) om het bij Tab over te slaan. Nogmaals om het weer op te nemen.
+- Rechtsklik op een voertuig om er direct in te stappen.
+- Sleep de titelbalk om de lijst overal op het scherm te plaatsen. Rechtsklik op de titelbalk zet hem terug.
+- De camera blijft stil zolang de lijst open is.
+- De volgorde wordt per savegame opgeslagen en blijft hetzelfde na het aanpassen van een voertuig in de winkel.
+- Nieuwe voertuigen worden achteraan de lijst toegevoegd.
+
+Alle toetsen kunnen in het besturingsmenu worden gewijzigd.
+]]></nl>
+<tr><![CDATA[
+Tab Sırası.
+Tab tuşunun araçlarınız arasında hangi sırayla geçeceğini ve hangi araçların atlanacağını seçin.
+
+- Sol Alt + O, çiftliğinizin araç listesini Tab sırasıyla açar.
+- Bir aracı fareyle yukarı veya aşağı sürükleyin ya da seçip Sol Alt + Yukarı / Aşağı kullanın.
+- Bir araca orta tıklayın (veya Sol Alt + S) ve Tab ile geçerken atlansın. Geri almak için tekrarlayın.
+- Doğrudan binmek için bir araca sağ tıklayın.
+- Listeyi ekranda istediğiniz yere taşımak için başlık çubuğunu sürükleyin. Başlık çubuğuna sağ tıklamak yerine geri koyar.
+- Liste açıkken kamera hareket etmez.
+- Sıra her kayıt için saklanır ve mağazada araç özelleştirildikten sonra da aynı kalır.
+- Yeni araçlar listenin sonuna eklenir.
+
+Tüm tuşlar kontrol menüsünden değiştirilebilir.
+]]></tr>
+    </description>
+
+    <l10n filenamePrefix="translations/translation"/>
+    <iconFilename>icon_TabOrder.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <actions>
+        <action name="TABORDER_TOGGLE_HUD" category="ONFOOT VEHICLE"/>
+        <action name="TABORDER_MOVE_UP" category="ONFOOT VEHICLE"/>
+        <action name="TABORDER_MOVE_DOWN" category="ONFOOT VEHICLE"/>
+        <action name="TABORDER_TOGGLE_SKIP" category="ONFOOT VEHICLE"/>
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="TABORDER_TOGGLE_HUD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_o"/>
+        </actionBinding>
+        <actionBinding action="TABORDER_MOVE_UP">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up"/>
+        </actionBinding>
+        <actionBinding action="TABORDER_MOVE_DOWN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down"/>
+        </actionBinding>
+        <actionBinding action="TABORDER_TOGGLE_SKIP">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_s"/>
+        </actionBinding>
+    </inputBinding>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/TabOrder.lua" />
+    </extraSourceFiles>
+
+</modDesc>

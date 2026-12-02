@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Ordre Tab" />
+		<text name="taborder_count" text="%d véhicules" />
+		<text name="taborder_countSkipped" text="%d véhicules, %d ignorés" />
+		<text name="taborder_current" text="(actuel)" />
+		<text name="taborder_skipTag" text="[ignoré]" />
+		<text name="taborder_empty" text="Votre ferme ne possède encore aucun véhicule." />
+		<text name="taborder_scroll" text="%d-%d sur %d (défiler)" />
+		<text name="taborder_hintDrag" text="Glissez une ligne pour changer sa place" />
+		<text name="taborder_hintSkip" text="Clic molette : ignorer / réinclure avec Tab" />
+		<text name="taborder_hintEnter" text="Clic droit : monter dans le véhicule" />
+		<text name="taborder_hintMove" text="Glissez le titre pour déplacer, clic droit pour réinitialiser" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Ordre Tab : ouvrir / fermer la liste" />
+		<text name="input_TABORDER_MOVE_UP" text="Ordre Tab : monter la sélection" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Ordre Tab : descendre la sélection" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Ordre Tab : ignorer / réinclure la sélection avec Tab" />
+	</texts>
+</l10n>

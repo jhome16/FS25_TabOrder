@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Tab Order" />
+		<text name="taborder_count" text="%d vehicles" />
+		<text name="taborder_countSkipped" text="%d vehicles, %d skipped" />
+		<text name="taborder_current" text="(current)" />
+		<text name="taborder_skipTag" text="[skip]" />
+		<text name="taborder_empty" text="No vehicles owned by your farm yet." />
+		<text name="taborder_scroll" text="%d-%d of %d (scroll)" />
+		<text name="taborder_hintDrag" text="Drag a row to change its place" />
+		<text name="taborder_hintSkip" text="Middle-click: skip / unskip when tabbing" />
+		<text name="taborder_hintEnter" text="Right-click: enter vehicle" />
+		<text name="taborder_hintMove" text="Drag the title bar to move, right-click it to reset" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Tab Order: open / close list" />
+		<text name="input_TABORDER_MOVE_UP" text="Tab Order: move selected up" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Tab Order: move selected down" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Tab Order: skip / unskip selected when tabbing" />
+	</texts>
+</l10n>

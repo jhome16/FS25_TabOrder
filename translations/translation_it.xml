@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Ordine Tab" />
+		<text name="taborder_count" text="%d veicoli" />
+		<text name="taborder_countSkipped" text="%d veicoli, %d saltati" />
+		<text name="taborder_current" text="(attuale)" />
+		<text name="taborder_skipTag" text="[saltato]" />
+		<text name="taborder_empty" text="La tua fattoria non possiede ancora veicoli." />
+		<text name="taborder_scroll" text="%d-%d di %d (scorri)" />
+		<text name="taborder_hintDrag" text="Trascina una riga per cambiarne la posizione" />
+		<text name="taborder_hintSkip" text="Clic centrale: salta / includi con Tab" />
+		<text name="taborder_hintEnter" text="Clic destro: sali sul veicolo" />
+		<text name="taborder_hintMove" text="Trascina il titolo per spostare, clic destro per ripristinare" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Ordine Tab: apri / chiudi elenco" />
+		<text name="input_TABORDER_MOVE_UP" text="Ordine Tab: sposta selezione su" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Ordine Tab: sposta selezione giù" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Ordine Tab: salta / includi selezione con Tab" />
+	</texts>
+</l10n>

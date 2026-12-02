@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Pořadí Tab" />
+		<text name="taborder_count" text="Vozidla: %d" />
+		<text name="taborder_countSkipped" text="Vozidla: %d, přeskočeno: %d" />
+		<text name="taborder_current" text="(aktuální)" />
+		<text name="taborder_skipTag" text="[přeskočeno]" />
+		<text name="taborder_empty" text="Tvoje farma zatím nevlastní žádná vozidla." />
+		<text name="taborder_scroll" text="%d-%d z %d (posunout)" />
+		<text name="taborder_hintDrag" text="Přetažením řádku změníš jeho pořadí" />
+		<text name="taborder_hintSkip" text="Prostřední tlačítko: přeskakovat / nepřeskakovat" />
+		<text name="taborder_hintEnter" text="Pravé tlačítko: nastoupit do vozidla" />
+		<text name="taborder_hintMove" text="Přetažením titulku přesuneš, pravým tlačítkem obnovíš" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Pořadí Tab: otevřít / zavřít seznam" />
+		<text name="input_TABORDER_MOVE_UP" text="Pořadí Tab: posunout výběr nahoru" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Pořadí Tab: posunout výběr dolů" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Pořadí Tab: přeskakovat / nepřeskakovat výběr" />
+	</texts>
+</l10n>

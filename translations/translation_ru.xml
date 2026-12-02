@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Порядок Tab" />
+		<text name="taborder_count" text="Техника: %d" />
+		<text name="taborder_countSkipped" text="Техника: %d, пропущено: %d" />
+		<text name="taborder_current" text="(текущая)" />
+		<text name="taborder_skipTag" text="[пропуск]" />
+		<text name="taborder_empty" text="У вашей фермы пока нет техники." />
+		<text name="taborder_scroll" text="%d-%d из %d (прокрутка)" />
+		<text name="taborder_hintDrag" text="Перетащите строку, чтобы изменить её место" />
+		<text name="taborder_hintSkip" text="Средняя кнопка: пропускать / не пропускать при Tab" />
+		<text name="taborder_hintEnter" text="Правая кнопка: сесть в технику" />
+		<text name="taborder_hintMove" text="Перетащите заголовок для перемещения, правая кнопка — сброс" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Порядок Tab: открыть / закрыть список" />
+		<text name="input_TABORDER_MOVE_UP" text="Порядок Tab: переместить выбранное вверх" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Порядок Tab: переместить выбранное вниз" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Порядок Tab: пропускать / не пропускать выбранное" />
+	</texts>
+</l10n>

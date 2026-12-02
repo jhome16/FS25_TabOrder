@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Tab Sırası" />
+		<text name="taborder_count" text="%d araç" />
+		<text name="taborder_countSkipped" text="%d araç, %d atlandı" />
+		<text name="taborder_current" text="(mevcut)" />
+		<text name="taborder_skipTag" text="[atlandı]" />
+		<text name="taborder_empty" text="Çiftliğinizin henüz aracı yok." />
+		<text name="taborder_scroll" text="%d-%d / %d (kaydır)" />
+		<text name="taborder_hintDrag" text="Yerini değiştirmek için satırı sürükleyin" />
+		<text name="taborder_hintSkip" text="Orta tık: Tab ile geçerken atla / dahil et" />
+		<text name="taborder_hintEnter" text="Sağ tık: araca bin" />
+		<text name="taborder_hintMove" text="Taşımak için başlığı sürükleyin, sıfırlamak için sağ tıklayın" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Tab Sırası: listeyi aç / kapat" />
+		<text name="input_TABORDER_MOVE_UP" text="Tab Sırası: seçimi yukarı taşı" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Tab Sırası: seçimi aşağı taşı" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Tab Sırası: seçimi Tab ile geçerken atla / dahil et" />
+	</texts>
+</l10n>

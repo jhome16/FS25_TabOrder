@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Tab-volgorde" />
+		<text name="taborder_count" text="%d voertuigen" />
+		<text name="taborder_countSkipped" text="%d voertuigen, %d overgeslagen" />
+		<text name="taborder_current" text="(huidig)" />
+		<text name="taborder_skipTag" text="[overslaan]" />
+		<text name="taborder_empty" text="Je boerderij heeft nog geen voertuigen." />
+		<text name="taborder_scroll" text="%d-%d van %d (scrollen)" />
+		<text name="taborder_hintDrag" text="Sleep een rij om de plaats te wijzigen" />
+		<text name="taborder_hintSkip" text="Middelklik: overslaan / opnemen bij Tab" />
+		<text name="taborder_hintEnter" text="Rechtsklik: voertuig instappen" />
+		<text name="taborder_hintMove" text="Sleep de titelbalk om te verplaatsen, rechtsklik om te resetten" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Tab-volgorde: lijst openen / sluiten" />
+		<text name="input_TABORDER_MOVE_UP" text="Tab-volgorde: selectie omhoog" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Tab-volgorde: selectie omlaag" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Tab-volgorde: selectie overslaan / opnemen bij Tab" />
+	</texts>
+</l10n>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Tab-Reihenfolge" />
+		<text name="taborder_count" text="%d Fahrzeuge" />
+		<text name="taborder_countSkipped" text="%d Fahrzeuge, %d übersprungen" />
+		<text name="taborder_current" text="(aktuell)" />
+		<text name="taborder_skipTag" text="[übersprungen]" />
+		<text name="taborder_empty" text="Dein Hof besitzt noch keine Fahrzeuge." />
+		<text name="taborder_scroll" text="%d-%d von %d (scrollen)" />
+		<text name="taborder_hintDrag" text="Zeile ziehen, um ihren Platz zu ändern" />
+		<text name="taborder_hintSkip" text="Mittelklick: beim Tabben überspringen / einbeziehen" />
+		<text name="taborder_hintEnter" text="Rechtsklick: in Fahrzeug einsteigen" />
+		<text name="taborder_hintMove" text="Titelleiste ziehen zum Verschieben, Rechtsklick setzt zurück" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Tab-Reihenfolge: Liste öffnen / schließen" />
+		<text name="input_TABORDER_MOVE_UP" text="Tab-Reihenfolge: Auswahl nach oben" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Tab-Reihenfolge: Auswahl nach unten" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Tab-Reihenfolge: Auswahl beim Tabben überspringen / einbeziehen" />
+	</texts>
+</l10n>

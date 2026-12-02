@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="taborder_title" text="Orden de Tab" />
+		<text name="taborder_count" text="%d vehículos" />
+		<text name="taborder_countSkipped" text="%d vehículos, %d omitidos" />
+		<text name="taborder_current" text="(actual)" />
+		<text name="taborder_skipTag" text="[omitido]" />
+		<text name="taborder_empty" text="Tu granja aún no tiene vehículos." />
+		<text name="taborder_scroll" text="%d-%d de %d (desplazar)" />
+		<text name="taborder_hintDrag" text="Arrastra una fila para cambiar su posición" />
+		<text name="taborder_hintSkip" text="Clic central: omitir / incluir al usar Tab" />
+		<text name="taborder_hintEnter" text="Clic derecho: subir al vehículo" />
+		<text name="taborder_hintMove" text="Arrastra el título para mover, clic derecho para restablecer" />
+		<text name="input_TABORDER_TOGGLE_HUD" text="Orden de Tab: abrir / cerrar lista" />
+		<text name="input_TABORDER_MOVE_UP" text="Orden de Tab: subir selección" />
+		<text name="input_TABORDER_MOVE_DOWN" text="Orden de Tab: bajar selección" />
+		<text name="input_TABORDER_TOGGLE_SKIP" text="Orden de Tab: omitir / incluir selección al usar Tab" />
+	</texts>
+</l10n>
